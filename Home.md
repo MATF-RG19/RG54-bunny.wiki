@@ -11,5 +11,18 @@
 * Primena transformacija 
 * Postavljanje svetla i boja materijala 
 
-
+**Druga nedelja**
+![Druga nedelja](https://github.com/MATF-RG19/RG54-bunny/blob/master/Images/Druga_nedelja/DeepinScreenshot_20200809190051.png)
+# U drugoj nedelji: 
+                   * kreirani su objekti(zeka i sargarepe od 3d objekata(sfera,kupa,cilindri))
+                   * dodato je dugme za izlaz iz programa ESC 
+                   * rad sa transformacijama(translacija)
+                   * poostavljanje svetla(direkciono,poziciono,ambijentalno i sjaj), boja materijala(napred/nazad) 
+                   * manje korekcije, doterivanje programa 
+                   * podesavanje inicijalizacija
+## Plan za sledecu nedelju je:
+* dodavanje animacije
+* dodatno sredjivanje programa
+* rad sa texturama
+* ... 
 

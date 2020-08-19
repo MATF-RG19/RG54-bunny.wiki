@@ -26,3 +26,9 @@
 * rad sa texturama
 * ... 
 
+**Treca nedelja**
+![Treca nedelja](https://github.com/MATF-RG19/RG54-bunny/blob/master/Images/Treca_nedelja/DeepinScreenshot_20200817160154.png)
+# U trecoj nedelji: 
+                  *dodata animacija i dugmici 
+                  *korekcije
+                  *rad sa texturama
